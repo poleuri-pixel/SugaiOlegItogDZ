@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-11T16:02:01.207580",
+  "total_threats": 5,
+  "threats": [
+    {
+      "type": "Suspicious IP",
+      "value": "203.0.113.77",
+      "detail": "19 событий Suricata",
+      "severity": "HIGH"
+    },
+    {
+      "type": "Suspicious IP",
+      "value": "192.168.1.10",
+      "detail": "8 событий Suricata",
+      "severity": "HIGH"
+    },
+    {
+      "type": "Suspicious IP",
+      "value": "198.51.100.23",
+      "detail": "7 событий Suricata",
+      "severity": "HIGH"
+    },
+    {
+      "type": "Suspicious IP",
+      "value": "10.0.0.8",
+      "detail": "3 событий Suricata",
+      "severity": "HIGH"
+    },
+    {
+      "type": "Suspicious IP",
+      "value": "192.168.1.25",
+      "detail": "2 событий Suricata",
+      "severity": "MEDIUM"
+    }
+  ],
+  "suspicious_ip_counts": {
+    "203.0.113.77": 19,
+    "192.168.1.10": 8,
+    "198.51.100.23": 7,
+    "10.0.0.8": 3,
+    "192.168.1.25": 2,
+    "10.0.0.5": 1
+  },
+  "vulnerabilities_found": 0
+}
